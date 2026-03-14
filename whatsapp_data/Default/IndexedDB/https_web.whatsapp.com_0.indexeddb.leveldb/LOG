@@ -1,0 +1,18 @@
+2026/03/14-16:18:47.430 3e14 Reusing MANIFEST C:\Users\hp\OneDrive\Desktop\projects\whatsapp-auto\whatsapp_data\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/14-16:18:47.431 3e14 Recovering log #185
+2026/03/14-16:18:47.474 3e14 Reusing old log C:\Users\hp\OneDrive\Desktop\projects\whatsapp-auto\whatsapp_data\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000185.log 
+2026/03/14-16:18:57.649 686c Level-0 table #193: started
+2026/03/14-16:18:57.690 686c Level-0 table #193: 1161798 bytes OK
+2026/03/14-16:18:57.695 686c Delete type=0 #185
+2026/03/14-16:18:57.799 5764 Compacting 1@1 + 4@2 files
+2026/03/14-16:18:57.879 5764 Generated table #194@1: 41452 keys, 2201399 bytes
+2026/03/14-16:18:57.975 5764 Generated table #195@1: 55339 keys, 2222170 bytes
+2026/03/14-16:18:58.016 5764 Generated table #196@1: 14215 keys, 2174647 bytes
+2026/03/14-16:18:58.089 5764 Generated table #197@1: 60160 keys, 2021534 bytes
+2026/03/14-16:18:58.089 5764 Compacted 1@1 + 4@2 files => 8619750 bytes
+2026/03/14-16:18:58.091 5764 compacted to: files[ 0 0 5 0 0 0 0 ]
+2026/03/14-16:18:58.092 5764 Delete type=2 #187
+2026/03/14-16:18:58.092 5764 Delete type=2 #188
+2026/03/14-16:18:58.093 5764 Delete type=2 #189
+2026/03/14-16:18:58.093 5764 Delete type=2 #190
+2026/03/14-16:18:58.093 5764 Delete type=2 #193
